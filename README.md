@@ -1,5 +1,7 @@
 # PCA-from-Scratch
 
+[Results](results/README.md) · [Notebook](notebooks/PCA.ipynb)
+
 This project implements Principal Component Analysis (PCA) from scratch using NumPy-only and Singular Value Decomposition (SVD).
 
 The goal is to understand PCA not as a black-box dimensionality reduction tool, but as a projection onto the directions of maximum variance.
